@@ -1,0 +1,6 @@
+{
+  "name": "ધોરણ 5 ગણિત - બેઝલાઈન ટ્રેકર",
+  "description": "ધોરણ 5 ગણિત બેઝલાઈન સર્વે પ્રશ્નાવલી - મૂલ્યાંકન, ડિજિટલ ટેસ્ટ, ટ્રેકિંગ અને PDF અહેવાલ એપ્લિકેશન",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
